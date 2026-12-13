@@ -19,7 +19,7 @@
 
 ## 安装
 
-前提：DSH 桌面版，且自带 `dsh-schedule`（Host 调度服务）。插件目录是本仓库的 [`plugin/`](plugin)。
+前提：DSH 桌面版 0.2.x 或 0.3.x（含 0.3 的预发布版本），且自带 `dsh-schedule`（Host 调度服务）。插件目录是本仓库的 [`plugin/`](plugin)。
 
 **从 npm 装（推荐）**：
 
