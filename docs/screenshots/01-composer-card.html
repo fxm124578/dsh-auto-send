@@ -1,0 +1,59 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="shot.css"></head>
+<body><div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="mark"></div>DeepSeek Harness</div>
+    <div class="newchat">＋ 新建会话</div>
+    <div class="sideLabel">最近会话</div>
+    <div class="sess active"><div class="dotm"></div>周报整理</div>
+    <div class="sess">插件兼容性检查</div>
+    <div class="sess">Docker 镜像排查</div>
+    <div class="sess">小红书文案</div>
+    <div class="sess">需求评审记录</div>
+    <div class="sess">发布清单</div>
+  </aside>
+  <main class="main">
+    <div class="topbar"><div>周报整理<span class="crumb">当前会话</span></div><div class="badge">本地</div></div>
+    <div class="chat">
+      <div class="userMsg"><div class="bubble">帮我检查一下 dsh-auto-send 在 DSH 0.3 下还能不能正常用。</div></div>
+      <div class="aiMsg">
+        <div class="who"><div class="avatar"></div>DeepSeek Harness</div>
+        <p>可以正常加载。客户端只用了 <code>slots</code> 和 <code>remote.schedule</code>，0.3 的接口没有变。</p>
+        <p>9 个冒烟用例全部通过：卡片默认状态、12:00 / 18:00 快按钮、自己定时表单、已排入后的胶囊、改期与取消都正常。</p>
+      </div>
+    </div>
+    <div class="composerWrap">
+      <div class="composer">
+        <div class="draft">把今天的工作周报整理一下，顺便列出明天的待办<span class="caret"></span></div>
+        <div class="composerRow">
+          <div class="leftIcons">
+            <button class="icob"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></button>
+            <button class="icob"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="11" height="9" rx="2"/><path d="M5 6.5l2 1.5-2 1.5"/></svg></button>
+          </div>
+          <div class="anchor">
+            <button class="clockBtn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.2"/><path d="M8 4.6V8l2.4 1.6"/></svg></button>
+            <div class="send"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12V4M4.5 7.5L8 4l3.5 3.5"/></svg></div>
+            <div class="popLayer">
+              <div class="pop">
+                <div class="popHead">
+                  <span class="popTitle"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.2"/><path d="M8 4.6V8l2.4 1.6"/></svg>定时发送</span>
+                  <div class="popRow">
+                    <div class="dots"><span class="dot on"></span><span class="dot orange"></span><span class="dot blue"></span></div>
+                    <button class="close">✕</button>
+                  </div>
+                </div>
+                <span class="hint">到点由 DSH 把这条消息发到当前会话</span>
+                <div class="popRow">
+                  <button class="quick"><b>12:00</b><i>明天</i></button>
+                  <button class="quick"><b>18:00</b><i>明天</i></button>
+                  <span class="link">自己定时</span>
+                </div>
+              </div>
+              <div class="popTip"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div></body></html>
